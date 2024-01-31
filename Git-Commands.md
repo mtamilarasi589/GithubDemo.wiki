@@ -1,5 +1,5 @@
 # Basic Git Commands
-cd F:
+* cd F:
 mkdir DevopsDemo
 cd DevopsDemo
 git clone https://github.com/mtamilarasi589/GithubDemo.git
@@ -12,10 +12,10 @@ git status
 git log
 git branch
 # Branching and Merging
-git branch b1
+* git branch b1
 git checkout b1
 git add .
 git commit -m "updation details"
 ## For adding new local repository to github remote repository,
-git push --set-upstream origin b1       
+* git push --set-upstream origin b1       
 git merge main
